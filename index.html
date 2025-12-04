@@ -1,0 +1,1252 @@
+<!doctype html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vera Lúcia Lopes - Advogada</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: #ffffff;
+      width: 100%;
+      height: 100%;
+      overflow-x: hidden;
+    }
+    .container {
+      width: 100%;
+      min-height: 100%;
+      padding: 0;
+    }
+    
+    /* Hero Section */
+    .hero {
+      min-height: 600px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 30% 50%, rgba(59, 130, 246, 0.3) 0%, transparent 50%),
+                  radial-gradient(circle at 70% 80%, rgba(147, 51, 234, 0.2) 0%, transparent 50%);
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+    }
+    .avatar-large {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      font-weight: 700;
+      color: white;
+      margin: 0 auto 30px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      border: 4px solid rgba(255, 255, 255, 0.2);
+    }
+    h1 {
+      font-size: 56px;
+      font-weight: 800;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+    .hero-subtitle {
+      font-size: 24px;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+    .hero-description {
+      font-size: 18px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 40px;
+      line-height: 1.6;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    
+    /* Buttons */
+    .btn-group {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 16px 40px;
+      font-size: 18px;
+      font-weight: 600;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+    .btn-primary {
+      background: white;
+      color: #1e3a8a;
+    }
+    .btn-primary:hover {
+      background: #f1f5f9;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 30px rgba(0, 0, 0, 0.3);
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+    
+    /* Navigation Cards */
+    .nav-section {
+      padding: 80px 20px;
+      background: #0f172a;
+    }
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .nav-card {
+      background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+      border-radius: 16px;
+      padding: 32px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+    .nav-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+      transform: scaleX(0);
+      transition: transform 0.3s ease;
+    }
+    .nav-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 40px rgba(59, 130, 246, 0.3);
+      border-color: rgba(59, 130, 246, 0.5);
+    }
+    .nav-card:hover::before {
+      transform: scaleX(1);
+    }
+    .nav-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .nav-card h3 {
+      font-size: 24px;
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+    .nav-card p {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    
+    /* Content Section */
+    .content-section {
+      padding: 60px 20px;
+      background: #1e293b;
+      display: none;
+    }
+    .content-section.active {
+      display: block;
+    }
+    .content-wrapper {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .back-btn {
+      background: rgba(59, 130, 246, 0.1);
+      color: #3b82f6;
+      border: 1px solid #3b82f6;
+      padding: 12px 24px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 40px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.3s ease;
+    }
+    .back-btn:hover {
+      background: rgba(59, 130, 246, 0.2);
+      transform: translateX(-4px);
+    }
+    .section-title {
+      font-size: 36px;
+      margin-bottom: 32px;
+      color: #3b82f6;
+      font-weight: 700;
+    }
+    .skill-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+      border-left: 4px solid #3b82f6;
+    }
+    .skill-card h4 {
+      font-size: 20px;
+      margin-bottom: 12px;
+      color: #60a5fa;
+    }
+    .skill-list {
+      list-style: none;
+      padding: 0;
+    }
+    .skill-list li {
+      padding: 8px 0;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .skill-list li::before {
+      content: '✓';
+      color: #3b82f6;
+      font-weight: 700;
+      margin-right: 12px;
+    }
+    
+    .highlight-box {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1));
+      border-left: 4px solid #3b82f6;
+      padding: 24px;
+      border-radius: 8px;
+      margin: 24px 0;
+    }
+    
+    .process-number {
+      color: #3b82f6;
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+    .info-item {
+      background: rgba(255, 255, 255, 0.05);
+      padding: 20px;
+      border-radius: 8px;
+    }
+    .info-item strong {
+      color: #60a5fa;
+      display: block;
+      margin-bottom: 8px;
+    }
+    
+    /* Chatbot Styles */
+    .chatbot-button {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(59, 130, 246, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      transition: all 0.3s ease;
+      z-index: 1000;
+    }
+    .chatbot-button:hover {
+      transform: scale(1.1);
+      box-shadow: 0 12px 32px rgba(59, 130, 246, 0.6);
+    }
+    .chatbot-button.active {
+      background: #ef4444;
+    }
+    
+    .chatbot-container {
+      position: fixed;
+      bottom: 120px;
+      right: 30px;
+      width: 380px;
+      height: 550px;
+      background: #1e293b;
+      border-radius: 16px;
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+      display: none;
+      flex-direction: column;
+      z-index: 999;
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      overflow: hidden;
+    }
+    .chatbot-container.active {
+      display: flex;
+    }
+    
+    .chatbot-header {
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      padding: 20px;
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .chatbot-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+    .chatbot-header-text h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .chatbot-header-text p {
+      margin: 4px 0 0 0;
+      font-size: 13px;
+      opacity: 0.9;
+    }
+    
+    .chatbot-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      background: #0f172a;
+    }
+    .chatbot-messages::-webkit-scrollbar {
+      width: 6px;
+    }
+    .chatbot-messages::-webkit-scrollbar-track {
+      background: #1e293b;
+    }
+    .chatbot-messages::-webkit-scrollbar-thumb {
+      background: #3b82f6;
+      border-radius: 3px;
+    }
+    
+    .message {
+      display: flex;
+      gap: 10px;
+      animation: fadeIn 0.3s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .message.bot {
+      align-self: flex-start;
+    }
+    .message.user {
+      align-self: flex-end;
+      flex-direction: row-reverse;
+    }
+    .message-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .message.user .message-avatar {
+      background: linear-gradient(135deg, #10b981, #059669);
+    }
+    .message-content {
+      background: #1e293b;
+      padding: 12px 16px;
+      border-radius: 12px;
+      max-width: 70%;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .message.user .message-content {
+      background: #3b82f6;
+      color: white;
+    }
+    
+    .quick-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .quick-option {
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid #3b82f6;
+      color: #60a5fa;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .quick-option:hover {
+      background: rgba(59, 130, 246, 0.2);
+      transform: scale(1.05);
+    }
+    
+    .chatbot-input-area {
+      padding: 16px;
+      background: #1e293b;
+      border-top: 1px solid rgba(59, 130, 246, 0.2);
+      display: flex;
+      gap: 10px;
+    }
+    .chatbot-input {
+      flex: 1;
+      background: #0f172a;
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      border-radius: 24px;
+      padding: 12px 18px;
+      color: white;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    .chatbot-input:focus {
+      border-color: #3b82f6;
+    }
+    .chatbot-input::placeholder {
+      color: rgba(255, 255, 255, 0.4);
+    }
+    .chatbot-send {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      transition: transform 0.2s ease;
+    }
+    .chatbot-send:hover {
+      transform: scale(1.1);
+    }
+    .chatbot-send:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    
+    .typing-indicator {
+      display: flex;
+      gap: 4px;
+      padding: 12px 16px;
+    }
+    .typing-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #60a5fa;
+      animation: typing 1.4s infinite;
+    }
+    .typing-dot:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+    .typing-dot:nth-child(3) {
+      animation-delay: 0.4s;
+    }
+    @keyframes typing {
+      0%, 60%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-10px); }
+    }
+    
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 36px;
+      }
+      .hero-subtitle {
+        font-size: 18px;
+      }
+      .hero-description {
+        font-size: 16px;
+      }
+      .btn-group {
+        flex-direction: column;
+        width: 100%;
+      }
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+      .nav-grid {
+        grid-template-columns: 1fr;
+      }
+      .chatbot-container {
+        width: calc(100% - 20px);
+        height: calc(100% - 140px);
+        right: 10px;
+        bottom: 110px;
+      }
+      .chatbot-button {
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+      }
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body>
+  <div class="container"><!-- Hero Section -->
+   <section class="hero" id="hero-section">
+    <div class="hero-content">
+     <div class="avatar-large" id="avatar-initials">
+      VL
+     </div>
+     <h1 id="full-name">Vera Lúcia Lopes</h1>
+     <p class="hero-subtitle" id="professional-title">Advogada • OAB/PR 122.237</p>
+     <p class="hero-description" id="hero-subtitle">Especialista em Atuação Processual e Contencioso Administrativo com foco em Direito Público, Concursos e Mandados de Segurança</p>
+     <div class="btn-group"><button class="btn btn-primary" id="cta-button" onclick="scrollToNav()"> <span>🚀</span> <span id="cta-text">Explorar Competências</span> </button> <button class="btn btn-secondary" onclick="showContact()"> <span>📧</span> <span>Entrar em Contato</span> </button>
+     </div>
+    </div>
+   </section><!-- Navigation Cards -->
+   <section class="nav-section" id="nav-section">
+    <div class="nav-grid">
+     <div class="nav-card" onclick="showSection('competencias')"><span class="nav-icon">⚖️</span>
+      <h3>Competências Processuais</h3>
+      <p>Elaboração de recursos, tutelas de urgência e estratégias recursais complexas</p>
+     </div>
+     <div class="nav-card" onclick="showSection('caso-pratico')"><span class="nav-icon">📋</span>
+      <h3>Caso de Destaque</h3>
+      <p>Atuação completa em processo de alta complexidade envolvendo concurso público</p>
+     </div>
+     <div class="nav-card" onclick="showSection('ferramentas')"><span class="nav-icon">🛠️</span>
+      <h3>Ferramentas &amp; Rotinas</h3>
+      <p>Domínio de sistemas processuais e metodologias de trabalho forense</p>
+     </div>
+     <div class="nav-card" onclick="showSection('experiencia')"><span class="nav-icon">💼</span>
+      <h3>Experiência Profissional</h3>
+      <p>Trajetória em advocacia contenciosa e direito administrativo</p>
+     </div>
+     <div class="nav-card" onclick="showSection('formacao')"><span class="nav-icon">🎓</span>
+      <h3>Formação &amp; Valores</h3>
+      <p>Capacitação acadêmica e princípios profissionais</p>
+     </div>
+     <div class="nav-card" onclick="showSection('contato')"><span class="nav-icon">📞</span>
+      <h3>Contato</h3>
+      <p>Informações para contato e disponibilidade</p>
+     </div>
+    </div>
+   </section><!-- Competências Section -->
+   <section class="content-section" id="competencias">
+    <div class="content-wrapper"><button class="back-btn" onclick="backToNav()">← Voltar ao Menu</button>
+     <h2 class="section-title">🔹 Competências Processuais Principais</h2>
+     <div class="skill-card">
+      <h4>1. Elaboração de Peças Recursais (nível avançado)</h4>
+      <ul class="skill-list">
+       <li>Agravo de Instrumento</li>
+       <li>Agravo Interno</li>
+       <li>Embargos de Declaração</li>
+       <li>Contrarrazões e manifestações estratégicas em mandados de segurança</li>
+       <li>Petições de tutela antecipada, liminares e pedidos subsidiários</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>2. Análise e Impugnação de Atos Administrativos</h4>
+      <ul class="skill-list">
+       <li>Experiência com casos envolvendo vinculação ao edital</li>
+       <li>Aplicação da teoria dos motivos determinantes</li>
+       <li>Controle de legalidade baseado na Lei 9.784/1999 (art. 50)</li>
+       <li>Identificação de vícios formais e materiais em decisões administrativas</li>
+       <li>Contestação de indeferimentos sem motivação suficiente</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>3. Gestão e Estratégia Probatória</h4>
+      <ul class="skill-list">
+       <li>Requisição, organização e impugnação de documentos administrativos</li>
+       <li>Análise de laudos, pareceres e informações técnicas</li>
+       <li>Verificação de ausência de provas da Administração como elemento decisório</li>
+       <li>Estruturação de quadro probatório para sustentar pedidos liminares</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>4. Domínio de Prazos Processuais e Fluxo Eletrônico</h4>
+      <ul class="skill-list">
+       <li>Acompanhamento contínuo de sistemas eletrônicos (PROJUDI, e-SAJ, PJe)</li>
+       <li>Cálculo de prazos úteis, estratégica tempestividade e respostas no tempo ideal</li>
+       <li>Controle operacional de intimações e eventos processuais</li>
+       <li>Redação de minutas para decisões, memoriais e sínteses para julgadores</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>5. Estratégias de Tutela Urgente e Recursal</h4>
+      <ul class="skill-list">
+       <li>Formulação clara de requisitos de fumus boni iuris e periculum in mora</li>
+       <li>Pedido de reserva de vaga em concursos (alternativo/subsidiário)</li>
+       <li>Sustentação técnica para concessão de liminar mesmo sem laudo da Administração</li>
+       <li>Elaboração de recursos visando evitar perda da utilidade do processo</li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- Caso Prático Section -->
+   <section class="content-section" id="caso-pratico">
+    <div class="content-wrapper"><button class="back-btn" onclick="backToNav()">← Voltar ao Menu</button>
+     <h2 class="section-title">🔹 Atuação de Destaque — Caso Prático (2025)</h2>
+     <div class="highlight-box">
+      <div class="process-number">
+       Processo: Agravo de Instrumento nº 0129516-81.2025.8.16.0000
+      </div>
+      <p style="color: rgba(255,255,255,0.7); margin-top: 8px;">Mandado de Segurança correlato — Concurso Público</p>
+     </div>
+     <p style="color: rgba(255,255,255,0.9); font-size: 18px; line-height: 1.7; margin-bottom: 32px;">Atuação em caso de alta complexidade envolvendo concurso público, com múltiplas frentes processuais simultâneas. Este caso consolidou a experiência em contencioso administrativo, manejo de provas e leitura estratégica de fluxos processuais.</p>
+     <div class="skill-card">
+      <h4>Principais Entregas Jurídicas</h4>
+      <ul class="skill-list">
+       <li>Redação integral de Agravo Interno robusto, impugnando decisão liminar e demonstrando falhas da Administração</li>
+       <li>Demonstração técnica de requisitos: fumus boni iuris e periculum in mora</li>
+       <li>Estratégia recursal de múltiplas camadas: pedido principal, subsidiário e suspensão de edital</li>
+       <li>Controle de fundamentação administrativa com amparo na Lei 9.784/1999</li>
+       <li>Análise crítica das informações da PGE e impugnação da ausência de laudo técnico</li>
+       <li>Gestão probatória completa com acompanhamento rigoroso de intimações e prazos</li>
+       <li>Organização argumentativa alinhada com precedentes do STJ</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>Produção Técnica de Peças</h4>
+      <ul class="skill-list">
+       <li>Agravo Interno — estrutura completa com tempestividade e fundamentos jurídicos</li>
+       <li>Agravo de Instrumento — seleção de documentos essenciais e matriz probatória</li>
+       <li>Embargos de Declaração — prequestionamento de matérias relevantes</li>
+       <li>Mandado de Segurança — fundamentação constitucional e manejo estratégico</li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- Ferramentas Section -->
+   <section class="content-section" id="ferramentas">
+    <div class="content-wrapper"><button class="back-btn" onclick="backToNav()">← Voltar ao Menu</button>
+     <h2 class="section-title">🔹 Ferramentas e Rotinas Processuais</h2>
+     <div class="skill-card">
+      <h4>Acompanhamento e Organização</h4>
+      <ul class="skill-list">
+       <li>Acompanhamento eletrônico diário de processos nos sistemas PJe, e-SAJ e PROJUDI</li>
+       <li>Desenvolvimento de cronogramas processuais e mapas mentais jurídicos</li>
+       <li>Controle rigoroso de prazos via planilhas e software jurídico especializado</li>
+       <li>Sistema de acompanhamento processual com geração de cronologias</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>Produção e Análise</h4>
+      <ul class="skill-list">
+       <li>Preparação de memoriais para julgamentos e sustentações orais</li>
+       <li>Redação precisa e direta com foco em convencimento técnico</li>
+       <li>Interpretação de decisões, intimações e despachos complexos</li>
+       <li>Elaboração de minutas e ofícios para órgãos públicos</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>Sistemas e Certificação</h4>
+      <ul class="skill-list">
+       <li>Domínio completo de PJe, e-SAJ e PROJUDI</li>
+       <li>Certificação Digital A1/A3 para assinatura eletrônica</li>
+       <li>Microsoft Office para documentação e organização</li>
+       <li>Ferramentas de controle de prazos e gestão processual</li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- Experiência Section -->
+   <section class="content-section" id="experiencia">
+    <div class="content-wrapper"><button class="back-btn" onclick="backToNav()">← Voltar ao Menu</button>
+     <h2 class="section-title">💼 Experiência Profissional</h2>
+     <div class="skill-card">
+      <h4>Advocacia Autônoma — Janeiro 2023 – Presente</h4>
+      <p style="color: #60a5fa; margin-bottom: 16px;">Atuação contenciosa em Direito Público e Administrativo</p>
+      <ul class="skill-list">
+       <li>Redaç��o de 15+ mandados de segurança e recursos administrativos para candidatos em concursos públicos</li>
+       <li>Interposição de agravos de instrumento e embargos de declaração em processos cíveis e administrativos</li>
+       <li>Gestão integral de prazos processuais e acompanhamento de movimentações nos sistemas PJe e e-SAJ</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>Estágio — Escritório de Advocacia Regional — 2021 – 2022</h4>
+      <p style="color: #60a5fa; margin-bottom: 16px;">Suporte processual em contencioso público e privado</p>
+      <ul class="skill-list">
+       <li>Elaboração de minutas de petições iniciais, contestações e recursos</li>
+       <li>Organização de documentação probatória e gestão de prazos processuais</li>
+       <li>Acompanhamento de audiências e sessões no Tribunal de Justiça do Paraná</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>Áreas de Atuação</h4>
+      <div class="info-grid">
+       <div class="info-item">
+        Direito Administrativo
+       </div>
+       <div class="info-item">
+        Concursos Públicos
+       </div>
+       <div class="info-item">
+        Mandados de Segurança
+       </div>
+       <div class="info-item">
+        Tutelas de Urgência
+       </div>
+       <div class="info-item">
+        Recursos em Tribunais
+       </div>
+       <div class="info-item">
+        Controle de Atos Administrativos
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Formação Section -->
+   <section class="content-section" id="formacao">
+    <div class="content-wrapper"><button class="back-btn" onclick="backToNav()">← Voltar ao Menu</button>
+     <h2 class="section-title">🎓 Formação &amp; Valores Profissionais</h2>
+     <div class="skill-card">
+      <h4>Formação Acadêmica</h4>
+      <ul class="skill-list">
+       <li>Bacharel em Direito — UNICESUMAR (2022)</li>
+       <li>Cursos em prática processual: recursos no CPC, tutelas de urgência e direito administrativo</li>
+       <li>Estudos contínuos em jurisprudência administrativa e precedentes vinculantes (STJ/STF)</li>
+       <li>Ênfase em MS 20.778/DF e Tema 784/STF para direitos de vagas supervenientes</li>
+      </ul>
+     </div>
+     <div class="skill-card">
+      <h4>Valores Profissionais</h4>
+      <ul class="skill-list">
+       <li>Rigor técnico na elaboração de peças e análise processual</li>
+       <li>Ética e sigilo profissional absolutos</li>
+       <li>Clareza e objetividade na comunicação processual</li>
+       <li>Compromisso absoluto com prazos e tempestividade</li>
+       <li>Postura estratégica orientada ao resultado</li>
+      </ul>
+     </div>
+    </div>
+   </section><!-- Contato Section -->
+   <section class="content-section" id="contato">
+    <div class="content-wrapper"><button class="back-btn" onclick="backToNav()">← Voltar ao Menu</button>
+     <h2 class="section-title">📞 Entre em Contato</h2>
+     <div class="info-grid">
+      <div class="skill-card">
+       <h4>📧 Email</h4>
+       <p style="color: rgba(255,255,255,0.8); margin-top: 12px;">vera.lopes@email.com</p>
+      </div>
+      <div class="skill-card">
+       <h4>📱 Telefone</h4>
+       <p style="color: rgba(255,255,255,0.8); margin-top: 12px;">(44) 98765-4321</p>
+      </div>
+      <div class="skill-card">
+       <h4>📍 Localização</h4>
+       <p style="color: rgba(255,255,255,0.8); margin-top: 12px;">Maringá, Paraná</p>
+      </div>
+      <div class="skill-card">
+       <h4>⚖️ OAB</h4>
+       <p style="color: rgba(255,255,255,0.8); margin-top: 12px;">OAB/PR 122.237</p>
+      </div>
+     </div>
+     <div class="highlight-box" style="margin-top: 32px;">
+      <h4 style="color: #60a5fa; margin-bottom: 12px;">Disponibilidade</h4>
+      <p style="color: rgba(255,255,255,0.8); line-height: 1.7;">Disponível para atuação processual em Direito Público e Administrativo, com foco em mandados de segurança, tutelas de urgência, recursos administrativos e judiciais em concursos públicos.</p>
+     </div>
+    </div>
+   </section>
+  </div><!-- Chatbot --> <button class="chatbot-button" id="chatbot-toggle" onclick="toggleChatbot()">⚖️</button>
+  <div class="chatbot-container" id="chatbot-container">
+   <div class="chatbot-header">
+    <div class="chatbot-avatar">
+     ⚖️
+    </div>
+    <div class="chatbot-header-text">
+     <h3>Assistente Jurídico</h3>
+     <p>Online • Tire suas dúvidas</p>
+    </div>
+   </div>
+   <div class="chatbot-messages" id="chatbot-messages"><!-- Messages will be added here -->
+   </div>
+   <div class="chatbot-input-area"><input type="text" class="chatbot-input" id="chatbot-input" placeholder="Digite sua dúvida jurídica..." onkeypress="handleKeyPress(event)"> <button class="chatbot-send" id="chatbot-send" onclick="sendMessage()">📤</button>
+   </div>
+  </div>
+  <script>
+    const defaultConfig = {
+      full_name: "Vera Lúcia Lopes",
+      professional_title: "Advogada • OAB/PR 122.237",
+      hero_subtitle: "Especialista em Atuação Processual e Contencioso Administrativo com foco em Direito Público, Concursos e Mandados de Segurança",
+      cta_text: "Explorar Competências",
+      background_color: "#0f172a",
+      accent_color: "#3b82f6",
+      text_color: "#ffffff",
+      card_color: "#1e293b",
+      secondary_color: "#8b5cf6",
+      font_family: "Inter",
+      font_size: 16
+    };
+
+    function showSection(sectionId) {
+      document.getElementById('hero-section').style.display = 'none';
+      document.getElementById('nav-section').style.display = 'none';
+      
+      document.querySelectorAll('.content-section').forEach(section => {
+        section.classList.remove('active');
+      });
+      
+      document.getElementById(sectionId).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function backToNav() {
+      document.querySelectorAll('.content-section').forEach(section => {
+        section.classList.remove('active');
+      });
+      
+      document.getElementById('hero-section').style.display = 'flex';
+      document.getElementById('nav-section').style.display = 'block';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function scrollToNav() {
+      document.getElementById('nav-section').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function showContact() {
+      showSection('contato');
+    }
+
+    // Chatbot functionality
+    const knowledgeBase = {
+      'concurso': {
+        keywords: ['concurso', 'concursos', 'público', 'edital', 'prova', 'classificação', 'nomeação', 'posse'],
+        response: 'Em relação a **Concursos Públicos**, você tem direito à nomeação respeitando a ordem de classificação. Se houver irregularidades no edital, indeferimento sem motivação ou se novas vagas forem abertas dentro do prazo de validade, é possível questionar judicialmente através de Mandado de Segurança. A Administração deve motivar todas as suas decisões (Lei 9.784/1999). Posso ajudar com alguma situação específica?'
+      },
+      'mandado': {
+        keywords: ['mandado', 'segurança', 'liminar', 'ms', 'urgência'],
+        response: 'O **Mandado de Segurança** é um remédio constitucional para proteger direito líquido e certo violado por autoridade pública. É necessário comprovar: 1) o direito líquido e certo (fumus boni iuris), 2) a ilegalidade ou abuso de poder, e 3) a urgência (periculum in mora) para concessão de liminar. O prazo para impetração é de 120 dias. Posso esclarecer algo mais específico?'
+      },
+      'administrativo': {
+        keywords: ['administrativo', 'administração', 'pública', 'ato', 'servidor', 'licitação'],
+        response: 'No **Direito Administrativo**, a Administração Pública deve seguir os princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE - art. 37, CF). Todos os atos devem ser motivados conforme Lei 9.784/1999. Vícios nos atos administrativos podem ser questionados judicialmente. Você tem alguma dúvida específica sobre atos administrativos ou servidores públicos?'
+      },
+      'constitucional': {
+        keywords: ['constitucional', 'constituição', 'direito fundamental', 'cf', 'stf'],
+        response: 'O **Direito Constitucional** garante seus direitos fundamentais previstos na Constituição Federal. Isso inclui: direitos individuais (vida, liberdade, igualdade), direitos sociais (educação, saúde, trabalho) e garantias como o devido processo legal, contraditório e ampla defesa. Qualquer violação pode ser questionada judicialmente. Sobre qual direito fundamental você gostaria de saber mais?'
+      },
+      'consumidor': {
+        keywords: ['consumidor', 'compra', 'produto', 'serviço', 'defeito', 'troca', 'garantia', 'cdc'],
+        response: 'O **Código de Defesa do Consumidor (CDC)** protege você em relações de consumo. Principais direitos: 1) Prazo de 7 dias para desistência de compras online, 2) 30 dias para produtos não duráveis e 90 dias para duráveis (vícios aparentes), 3) Direito à troca ou devolução do dinheiro, 4) Publicidade enganosa é crime. Você teve algum problema específico como consumidor?'
+      },
+      'prazo': {
+        keywords: ['prazo', 'prazos', 'tempo', 'quando', 'dias'],
+        response: 'Sobre **Prazos Processuais**: Mandado de Segurança tem prazo de 120 dias a contar da ciência do ato. Recursos variam: Agravo de Instrumento (15 dias), Apelação (15 dias), Embargos de Declaração (5 dias). Os prazos são contados em dias úteis. É fundamental respeitar os prazos para não perder o direito de recorrer! Qual prazo específico você precisa saber?'
+      },
+      'recurso': {
+        keywords: ['recurso', 'recorrer', 'apelação', 'agravo', 'embargos'],
+        response: 'Os principais **Recursos** são: 1) **Apelação** - contra sentenças (15 dias), 2) **Agravo de Instrumento** - contra decisões interlocutórias (15 dias), 3) **Agravo Interno** - contra decisões monocráticas no tribunal, 4) **Embargos de Declaração** - para esclarecer omissões/contradições (5 dias). Cada recurso tem requisitos específicos. Você recebeu alguma decisão que gostaria de recorrer?'
+      },
+      'tutela': {
+        keywords: ['tutela', 'antecipada', 'urgência', 'cautelar', 'provisória'],
+        response: 'A **Tutela de Urgência** pode ser concedida quando há: 1) Probabilidade do direito (fumus boni iuris) - indícios de que você tem razão, e 2) Perigo de dano ou risco ao resultado útil (periculum in mora) - prejuízo irreparável se esperar. Pode ser pedida no início ou durante o processo. É muito utilizada em casos de concursos públicos e atos administrativos. Você tem uma situação urgente?'
+      },
+      'documentos': {
+        keywords: ['documento', 'documentos', 'prova', 'provas', 'comprovante'],
+        response: 'Para processos judiciais, especialmente **Mandado de Segurança**, é essencial reunir: 1) Documentos que comprovem o direito (editais, publicações oficiais, protocolos), 2) Provas da violação ou ilegalidade, 3) Comprovante de notificação/ciência do ato. Cópias autenticadas ou digitais oficiais são aceitas. Quanto mais documentação, melhor! Você tem dúvida sobre quais documentos reunir?'
+      }
+    };
+
+    let chatHistory = [];
+    let chatbotOpen = false;
+
+    function toggleChatbot() {
+      const container = document.getElementById('chatbot-container');
+      const button = document.getElementById('chatbot-toggle');
+      chatbotOpen = !chatbotOpen;
+      
+      if (chatbotOpen) {
+        container.classList.add('active');
+        button.classList.add('active');
+        button.textContent = '✖️';
+        
+        if (chatHistory.length === 0) {
+          setTimeout(() => {
+            addBotMessage('Olá! 👋 Sou o Assistente Jurídico da Dra. Vera Lúcia. Estou aqui para esclarecer suas dúvidas sobre:', true);
+          }, 300);
+        }
+      } else {
+        container.classList.remove('active');
+        button.classList.remove('active');
+        button.textContent = '⚖️';
+      }
+    }
+
+    function addMessage(text, isBot, showOptions = false) {
+      const messagesContainer = document.getElementById('chatbot-messages');
+      const messageDiv = document.createElement('div');
+      messageDiv.className = `message ${isBot ? 'bot' : 'user'}`;
+      
+      const avatar = document.createElement('div');
+      avatar.className = 'message-avatar';
+      avatar.textContent = isBot ? '⚖️' : '👤';
+      
+      const content = document.createElement('div');
+      content.className = 'message-content';
+      content.innerHTML = text.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>');
+      
+      messageDiv.appendChild(avatar);
+      messageDiv.appendChild(content);
+      
+      messagesContainer.appendChild(messageDiv);
+      
+      if (isBot && showOptions) {
+        setTimeout(() => {
+          addQuickOptions();
+        }, 500);
+      }
+      
+      messagesContainer.scrollTop = messagesContainer.scrollHeight;
+    }
+
+    function addBotMessage(text, showOptions = false) {
+      chatHistory.push({ role: 'bot', text });
+      addMessage(text, true, showOptions);
+    }
+
+    function addUserMessage(text) {
+      chatHistory.push({ role: 'user', text });
+      addMessage(text, false);
+    }
+
+    function addQuickOptions() {
+      const messagesContainer = document.getElementById('chatbot-messages');
+      const optionsDiv = document.createElement('div');
+      optionsDiv.className = 'message bot';
+      
+      const avatar = document.createElement('div');
+      avatar.className = 'message-avatar';
+      avatar.textContent = '⚖️';
+      
+      const content = document.createElement('div');
+      content.className = 'message-content';
+      
+      const quickOptions = document.createElement('div');
+      quickOptions.className = 'quick-options';
+      
+      const topics = [
+        { text: '⚖️ Concursos Públicos', key: 'concurso' },
+        { text: '📋 Mandado de Segurança', key: 'mandado' },
+        { text: '🏛️ Direito Administrativo', key: 'administrativo' },
+        { text: '📜 Direito Constitucional', key: 'constitucional' },
+        { text: '🛒 Direito do Consumidor', key: 'consumidor' },
+        { text: '⏰ Prazos Processuais', key: 'prazo' }
+      ];
+      
+      topics.forEach(topic => {
+        const button = document.createElement('button');
+        button.className = 'quick-option';
+        button.textContent = topic.text;
+        button.onclick = () => handleQuickOption(topic.key);
+        quickOptions.appendChild(button);
+      });
+      
+      content.appendChild(quickOptions);
+      optionsDiv.appendChild(avatar);
+      optionsDiv.appendChild(content);
+      messagesContainer.appendChild(optionsDiv);
+      messagesContainer.scrollTop = messagesContainer.scrollHeight;
+    }
+
+    function handleQuickOption(key) {
+      const topic = {
+        'concurso': 'Concursos Públicos',
+        'mandado': 'Mandado de Segurança',
+        'administrativo': 'Direito Administrativo',
+        'constitucional': 'Direito Constitucional',
+        'consumidor': 'Direito do Consumidor',
+        'prazo': 'Prazos Processuais'
+      };
+      
+      addUserMessage(topic[key]);
+      showTypingIndicator();
+      
+      setTimeout(() => {
+        removeTypingIndicator();
+        const response = knowledgeBase[key].response;
+        addBotMessage(response);
+        
+        setTimeout(() => {
+          addBotMessage('Tem alguma outra dúvida? Pode digitar no campo abaixo ou escolher outro tema! 😊');
+        }, 1000);
+      }, 1500);
+    }
+
+    function showTypingIndicator() {
+      const messagesContainer = document.getElementById('chatbot-messages');
+      const typingDiv = document.createElement('div');
+      typingDiv.className = 'message bot';
+      typingDiv.id = 'typing-indicator';
+      
+      const avatar = document.createElement('div');
+      avatar.className = 'message-avatar';
+      avatar.textContent = '⚖️';
+      
+      const content = document.createElement('div');
+      content.className = 'message-content';
+      
+      const indicator = document.createElement('div');
+      indicator.className = 'typing-indicator';
+      indicator.innerHTML = '<div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div>';
+      
+      content.appendChild(indicator);
+      typingDiv.appendChild(avatar);
+      typingDiv.appendChild(content);
+      messagesContainer.appendChild(typingDiv);
+      messagesContainer.scrollTop = messagesContainer.scrollHeight;
+    }
+
+    function removeTypingIndicator() {
+      const indicator = document.getElementById('typing-indicator');
+      if (indicator) {
+        indicator.remove();
+      }
+    }
+
+    function findBestMatch(userInput) {
+      const input = userInput.toLowerCase();
+      let bestMatch = null;
+      let maxMatches = 0;
+      
+      for (const [key, data] of Object.entries(knowledgeBase)) {
+        let matches = 0;
+        data.keywords.forEach(keyword => {
+          if (input.includes(keyword)) {
+            matches++;
+          }
+        });
+        
+        if (matches > maxMatches) {
+          maxMatches = matches;
+          bestMatch = key;
+        }
+      }
+      
+      return bestMatch;
+    }
+
+    function sendMessage() {
+      const input = document.getElementById('chatbot-input');
+      const text = input.value.trim();
+      
+      if (!text) return;
+      
+      addUserMessage(text);
+      input.value = '';
+      
+      showTypingIndicator();
+      
+      setTimeout(() => {
+        removeTypingIndicator();
+        
+        const match = findBestMatch(text);
+        
+        if (match) {
+          addBotMessage(knowledgeBase[match].response);
+          setTimeout(() => {
+            addBotMessage('Posso ajudar com mais alguma coisa? 😊');
+          }, 1000);
+        } else {
+          addBotMessage('Entendo sua dúvida! Para questões específicas como essa, recomendo entrar em contato diretamente com a Dra. Vera Lúcia para uma consulta personalizada. 📞');
+          setTimeout(() => {
+            addBotMessage('Posso esclarecer dúvidas gerais sobre: Concursos Públicos, Mandado de Segurança, Direito Administrativo, Constitucional e do Consumidor. Quer saber sobre algum desses temas?', true);
+          }, 1500);
+        }
+      }, 1500);
+    }
+
+    function handleKeyPress(event) {
+      if (event.key === 'Enter') {
+        sendMessage();
+      }
+    }
+
+    async function onConfigChange(config) {
+      const fullName = config.full_name || defaultConfig.full_name;
+      document.getElementById('full-name').textContent = fullName;
+      
+      const initials = fullName.split(' ')
+        .filter(word => word.length > 0)
+        .slice(0, 2)
+        .map(word => word[0].toUpperCase())
+        .join('');
+      document.getElementById('avatar-initials').textContent = initials;
+      
+      document.getElementById('professional-title').textContent = config.professional_title || defaultConfig.professional_title;
+      document.getElementById('hero-subtitle').textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+      document.getElementById('cta-text').textContent = config.cta_text || defaultConfig.cta_text;
+
+      const backgroundColor = config.background_color || defaultConfig.background_color;
+      const accentColor = config.accent_color || defaultConfig.accent_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const cardColor = config.card_color || defaultConfig.card_color;
+      const secondaryColor = config.secondary_color || defaultConfig.secondary_color;
+
+      document.body.style.background = `linear-gradient(135deg, ${backgroundColor} 0%, ${cardColor} 100%)`;
+      document.body.style.color = textColor;
+      
+      document.querySelectorAll('.section-title').forEach(el => {
+        el.style.color = accentColor;
+      });
+      
+      document.querySelectorAll('.skill-card').forEach(card => {
+        card.style.borderLeftColor = accentColor;
+      });
+
+      document.querySelectorAll('.highlight-box').forEach(box => {
+        box.style.borderLeftColor = accentColor;
+      });
+
+      const customFont = config.font_family || defaultConfig.font_family;
+      const baseFontStack = '-apple-system, BlinkMacSystemFont, sans-serif';
+      document.body.style.fontFamily = `${customFont}, ${baseFontStack}`;
+
+      const baseSize = config.font_size || defaultConfig.font_size;
+      document.querySelector('h1').style.fontSize = `${baseSize * 3.5}px`;
+      document.querySelector('.hero-subtitle').style.fontSize = `${baseSize * 1.5}px`;
+      document.querySelector('.hero-description').style.fontSize = `${baseSize * 1.125}px`;
+      document.querySelectorAll('.section-title').forEach(el => {
+        el.style.fontSize = `${baseSize * 2.25}px`;
+      });
+      document.querySelectorAll('.nav-card h3').forEach(el => {
+        el.style.fontSize = `${baseSize * 1.5}px`;
+      });
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.background_color || defaultConfig.background_color,
+              set: (value) => {
+                config.background_color = value;
+                window.elementSdk.setConfig({ background_color: value });
+              }
+            },
+            {
+              get: () => config.card_color || defaultConfig.card_color,
+              set: (value) => {
+                config.card_color = value;
+                window.elementSdk.setConfig({ card_color: value });
+              }
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (value) => {
+                config.text_color = value;
+                window.elementSdk.setConfig({ text_color: value });
+              }
+            },
+            {
+              get: () => config.accent_color || defaultConfig.accent_color,
+              set: (value) => {
+                config.accent_color = value;
+                window.elementSdk.setConfig({ accent_color: value });
+              }
+            },
+            {
+              get: () => config.secondary_color || defaultConfig.secondary_color,
+              set: (value) => {
+                config.secondary_color = value;
+                window.elementSdk.setConfig({ secondary_color: value });
+              }
+            }
+          ],
+          borderables: [],
+          fontEditable: {
+            get: () => config.font_family || defaultConfig.font_family,
+            set: (value) => {
+              config.font_family = value;
+              window.elementSdk.setConfig({ font_family: value });
+            }
+          },
+          fontSizeable: {
+            get: () => config.font_size || defaultConfig.font_size,
+            set: (value) => {
+              config.font_size = value;
+              window.elementSdk.setConfig({ font_size: value });
+            }
+          }
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ["full_name", config.full_name || defaultConfig.full_name],
+          ["professional_title", config.professional_title || defaultConfig.professional_title],
+          ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+          ["cta_text", config.cta_text || defaultConfig.cta_text]
+        ])
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9a8cba73d66ff1f2',t:'MTc2NDg2NjI0NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
